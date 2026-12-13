@@ -187,7 +187,7 @@ These required asset modifications and we felt it was better suited to a mod to 
 The Xbox version of the game has several missing sound effects.
 See [details here][issue 44] if interested.
 
-You will need to use a SFX Restoration mod to fix these defects.
+You will need to use a [SFX Restoration mod to fix these defects](https://gamebanana.com/mods/753099).
 
 ### What other platforms will be supported?
 
