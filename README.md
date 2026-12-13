@@ -2,9 +2,6 @@
     <img src="https://github.com/FoxWorkshop/ShadowRecompResources/blob/master/images/logo/logo.png?raw=true" width="1024"/>
 </p>
 
-<h3 align="center">
-    Happy 21st Birthday, Shadow The Hedgehog
-</h3>
 
 <p align="center">
     <a href="https://github.com/FoxWorkshop/ShadowRecomp/releases/latest"><b>Download</b></a>
