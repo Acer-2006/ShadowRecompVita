@@ -2112,8 +2112,8 @@ static VulkanSwapChain* GetVulkanSwapChain()
 static void SetSwapChainVsync()
 {
 	g_swapChain->setVsyncEnabled(Config::VSync);
-	// FIFO is default, MAILBOX if supported
-	if (g_vulkan && Config::VSync && GetVulkanSwapChain()->mailboxPresentModeSupported)
+	// FIFO is default, MAILBOX if supported unless FIFO is forced
+	if (g_vulkan && Config::VSync && Config::VSyncMode != EVSyncMode::FIFO && GetVulkanSwapChain()->mailboxPresentModeSupported)
 	{
 		GetVulkanSwapChain()->requiredPresentMode = VK_PRESENT_MODE_MAILBOX_KHR;
 	}
