@@ -23,24 +23,13 @@
 
 ---
 
-Shadow Recompiled is an unofficial PC port of the original Xbox version of Shadow the Hedgehog (2005) created through the process of static recompilation.
-The port supports Windows and Linux.
+Shadow Recompiled is an unofficial PSVITA port of the original Xbox version of Shadow the Hedgehog (2005) created through the process of static recompilation.
+The port supports Windows and Linux. 
 
 **This project does not include any game assets. You must provide the files from your own legally acquired copy of the game to install or build Shadow Recompiled.**
 
 [XboxRecomp2] (previously [XboxRecomp](https://github.com/FoxWorkshop/XboxRecomp)) is the main recompiler used for converting the game's original x86 code into compatible C++. 
 The development of that recompiler was directly inspired by [XenonRecomp](https://github.com/hedge-dev/XenonRecomp), which was used to create [Sonic Unleashed Recompiled](https://github.com/hedge-dev/UnleashedRecomp).
-
-## Minimum System Requirements
-
-- CPU: Sandy Bridge (2011) equivalent or newer
-- GPU with support for Direct3D 12.0 (Shader Model 6) or Vulkan 1.2
-    - Anything 2012+ for AMD/Nvidia and 2015+ for Intel
-- Operating System:
-    - Windows 10 (1909+)
-    - A modern Linux distro
-- Storage:
-    - 2.4 GiB required
 
 ## Features
 
